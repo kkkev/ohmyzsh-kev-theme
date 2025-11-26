@@ -1,0 +1,136 @@
+<svg width="1000" height="500" xmlns="http://www.w3.org/2000/svg">
+  <!-- Dark background -->
+  <rect width="1000" height="500" fill="#1e1e1e"/>
+
+  <!-- Terminal text styling -->
+  <style>
+    .terminal-text {
+      font-family: 'Monaco', 'Menlo', 'Consolas', monospace;
+      font-size: 14px;
+      font-weight: 400;
+    }
+    .segment-text {
+      font-family: 'Monaco', 'Menlo', 'Consolas', monospace;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .separator {
+      font-family: 'Monaco', 'Menlo', 'Consolas', monospace;
+      font-size: 14px;
+      fill: #404040;
+    }
+    .output-text {
+      font-family: 'Monaco', 'Menlo', 'Consolas', monospace;
+      font-size: 13px;
+      fill: #cccccc;
+    }
+  </style>
+
+  <!-- Title -->
+  <text x="20" y="30" class="terminal-text" fill="#ffffff" font-weight="bold">Kev Theme - oh-my-zsh with Jujutsu Integration</text>
+
+  <!-- Example 1: SSH with dirty status and command output -->
+  <g transform="translate(20, 60)">
+    <!-- Separator line -->
+    <text x="0" y="0" class="separator">────────────────────────────────────────────────────────────────────────────────────────────────</text>
+
+    <!-- Host segment (magenta) -->
+    <rect y="10" width="70" height="26" fill="#af5fff" rx="0"/>
+    <text x="10" y="28" class="segment-text" fill="#1c1c1c">fred</text>
+    <!-- Arrow: magenta to cyan -->
+    <path d="M70,10 L82,23 L70,36 Z" fill="#5fafff"/>
+    <path d="M70,10 L82,23 L70,36 Z" fill="#af5fff" opacity="0.3"/>
+
+    <!-- Directory segment (cyan) -->
+    <rect x="82" y="10" width="180" height="26" fill="#5fafff"/>
+    <text x="92" y="28" class="segment-text" fill="#1c1c1c">~/projects/myapp</text>
+    <!-- Arrow: cyan to yellow -->
+    <path d="M262,10 L274,23 L262,36 Z" fill="#ffaf00"/>
+    <path d="M262,10 L274,23 L262,36 Z" fill="#5fafff" opacity="0.3"/>
+
+    <!-- JJ dirty segment (yellow) -->
+    <rect x="274" y="10" width="270" height="26" fill="#ffaf00"/>
+    <text x="284" y="28" class="segment-text" fill="#1c1c1c">kmrnpv7w  <tspan font-weight="bold">nrw</tspan>nvyx main ●</text>
+
+    <!-- End arrow -->
+    <path d="M544,10 L556,23 L544,36 Z" fill="#1e1e1e"/>
+    <path d="M544,10 L556,23 L544,36 Z" fill="#ffaf00" opacity="0.3"/>
+
+    <!-- Command and output -->
+    <text x="565" y="28" class="terminal-text" fill="#00ff00">$</text>
+    <text x="580" y="28" class="terminal-text" fill="#ffffff">jj st</text>
+    <text x="0" y="53" class="output-text">Working copy changes:</text>
+    <text x="0" y="69" class="output-text">M src/main.rs</text>
+    <text x="0" y="85" class="output-text">M Cargo.toml</text>
+  </g>
+
+  <!-- Example 2: Localhost with clean status -->
+  <g transform="translate(20, 180)">
+    <!-- Separator line -->
+    <text x="0" y="0" class="separator">────────────────────────────────────────────────────────────────────────────────────────────────</text>
+
+    <!-- Directory segment (cyan) - no host shown -->
+    <rect y="10" width="200" height="26" fill="#5fafff" rx="0"/>
+    <text x="10" y="28" class="segment-text" fill="#1c1c1c">~/workspace/theme</text>
+    <!-- Arrow: cyan to green -->
+    <path d="M200,10 L212,23 L200,36 Z" fill="#5faf5f"/>
+    <path d="M200,10 L212,23 L200,36 Z" fill="#5fafff" opacity="0.3"/>
+
+    <!-- JJ clean segment (green) -->
+    <rect x="212" y="10" width="220" height="26" fill="#5faf5f"/>
+    <text x="222" y="28" class="segment-text" fill="#1c1c1c">vwnxwwyu  <tspan font-weight="bold">qm</tspan>lpmykx</text>
+
+    <!-- End arrow -->
+    <path d="M432,10 L444,23 L432,36 Z" fill="#1e1e1e"/>
+    <path d="M432,10 L444,23 L432,36 Z" fill="#5faf5f" opacity="0.3"/>
+
+    <!-- Command and output -->
+    <text x="453" y="28" class="terminal-text" fill="#00ff00">$</text>
+    <text x="468" y="28" class="terminal-text" fill="#ffffff">ls -l</text>
+    <text x="0" y="53" class="output-text">-rw-r--r--  1 kevin  staff   4521 Nov 26 21:15 kev.zsh-theme</text>
+    <text x="0" y="69" class="output-text">-rw-r--r--  1 kevin  staff   2134 Nov 26 20:42 README.md</text>
+    <text x="0" y="85" class="output-text">-rwxr-xr-x  1 kevin  staff    856 Nov 26 21:10 update-theme.sh</text>
+  </g>
+
+  <!-- Example 3: Conflict status -->
+  <g transform="translate(20, 300)">
+    <!-- Separator line -->
+    <text x="0" y="0" class="separator">────────────────────────────────────────────────────────────────────────────────────────────────</text>
+
+    <!-- Directory segment (cyan) -->
+    <rect y="10" width="140" height="26" fill="#5fafff" rx="0"/>
+    <text x="10" y="28" class="segment-text" fill="#1c1c1c">~/myrepo</text>
+    <!-- Arrow: cyan to red -->
+    <path d="M140,10 L152,23 L140,36 Z" fill="#d75f5f"/>
+    <path d="M140,10 L152,23 L140,36 Z" fill="#5fafff" opacity="0.3"/>
+
+    <!-- JJ conflict segment (red) -->
+    <rect x="152" y="10" width="300" height="26" fill="#d75f5f"/>
+    <text x="162" y="28" class="segment-text" fill="#ffffff">rlvkpnrk main  <tspan font-weight="bold">xyz</tspan>pqwmn ? ✖</text>
+
+    <!-- End arrow -->
+    <path d="M452,10 L464,23 L452,36 Z" fill="#1e1e1e"/>
+    <path d="M452,10 L464,23 L452,36 Z" fill="#d75f5f" opacity="0.3"/>
+
+    <!-- Command and output -->
+    <text x="473" y="28" class="terminal-text" fill="#00ff00">$</text>
+    <text x="488" y="28" class="terminal-text" fill="#ffffff">jj log -r @ -n 1</text>
+    <text x="0" y="53" class="output-text" fill="#ff5555">@  xyzpqwmn (no description set)</text>
+    <text x="0" y="69" class="output-text" fill="#ff5555">   Has conflicts in 2 files</text>
+  </g>
+
+  <!-- Legend -->
+  <g transform="translate(20, 410)">
+    <text x="0" y="0" class="terminal-text" fill="#888888" font-size="13" font-weight="bold">Features:</text>
+    <text x="0" y="20" class="terminal-text" fill="#aaaaaa" font-size="12">• Powerline-style arrows with automatic light/dark mode support</text>
+    <text x="0" y="37" class="terminal-text" fill="#aaaaaa" font-size="12">• Shows hostname only in SSH sessions, username only if different from default</text>
+    <text x="0" y="54" class="terminal-text" fill="#aaaaaa" font-size="12">• Jujutsu integration: displays parent  current with bold unique prefix</text>
+    <text x="0" y="71" class="terminal-text" fill="#aaaaaa" font-size="12">• UTF-8 separator lines using Perl for cross-platform compatibility</text>
+
+    <text x="550" y="0" class="terminal-text" fill="#888888" font-size="13" font-weight="bold">Status Indicators:</text>
+    <text x="550" y="20" class="terminal-text" fill="#aaaaaa" font-size="12">● = has uncommitted changes</text>
+    <text x="550" y="37" class="terminal-text" fill="#aaaaaa" font-size="12">? = no description</text>
+    <text x="550" y="54" class="terminal-text" fill="#aaaaaa" font-size="12">✖ = has conflicts</text>
+    <text x="550" y="71" class="terminal-text" fill="#aaaaaa" font-size="12">↑ = has children commits</text>
+  </g>
+</svg>
